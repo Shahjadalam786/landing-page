@@ -1,0 +1,239 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Font Awesome CDN for social media icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-papLF8jlH8vHqH+OaHTgrzTfDbA5PgZMQ5dQFS4cvwJ3RKwDtt+cXKa8g3jl7c7VwU9uHhTzSt0G7EvP5a6jhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    footer .social-icons {
+  text-align: center;
+  padding: 20px;
+}
+
+footer .social-icons a {
+  color: white;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #FFD700; /* Golden on hover */
+}
+
+
+    body {
+      line-height: 1.6;
+      background-color: #eef2f3;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e3d59, #295072);
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #295072;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      color: #fff;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #35d604;
+      border-radius: 5px;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .content {
+      padding: 50px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      background: #fff;
+    }
+
+    .box {
+      background: #fdfdfd;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+    }
+
+    .box h2 {
+      margin-bottom: 15px;
+      color: #1e3d59;
+    }
+
+    .box ul li {
+      margin-left: 20px;
+      margin-bottom: 8px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    form button {
+      padding: 12px;
+      background-color: #1e3d59;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background-color: #35d604;
+    }
+
+    footer {
+      background: linear-gradient(to right, #1e3d59, #295072);
+      color: #fff;
+      text-align: center;
+      padding: 25px 0 10px;
+      font-size: 0.95rem;
+    }
+
+    .social-icons {
+      margin-bottom: 15px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #6dff40;
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <h1>Welcome to My Landing Page</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Build Your Web Future Here</h1>
+  </section>
+
+  <section class="content" id="about">
+    <div class="box">
+      <h2>About Us</h2>
+      <p>We are a web development team passionate about building creative and modern websites using HTML and CSS. Our goal is to help clients establish a strong online presence.</p>
+    </div>
+  </section>
+
+  <section class="content" id="services">
+    <div class="box">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Website Design and Development</li>
+        <li>SEO Optimization</li>
+        <li>Digital Marketing</li>
+        <li>Responsive Design</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="content" id="contact">
+    <div class="box">
+      <h2>Contact form</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="tel" placeholder="Your Phone Number" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p><strong>Contact Us for me</strong></p>
+      <p><strong>Name:</strong> Shahjad Alam</p>
+      <p><strong>Email:</strong> shahjadalam8800@gmail.com</p>
+      <p><strong>Phone:</strong> +91-9354781864</p>
+      <p><strong>Location:</strong> Greater Noida, India</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/shahjad-alam-ansari786/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/profile.php?id=100022263150600" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/shahjadalam786/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/Shahjadalam786" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://studio.youtube.com/channel/UC4Reg3ZnHi0VstziNXO3Hcg/videos/upload?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>&copy; 2025 Simple Landing Page. All rights reserved.</p>
+  </footer>
+</body>
+</html>
